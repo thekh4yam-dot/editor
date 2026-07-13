@@ -9,7 +9,7 @@
 
 export const portfolio = {
   // --- Identity -------------------------------------------------------------
-  name: "Khayam Ijaz",
+  name: "Sharp Motion",
   role: "Video Editor",
   tagline: "I cut footage into stories people can't scroll past.",
 
@@ -18,9 +18,9 @@ export const portfolio = {
     "Commercial, narrative, and short-form edits for brands and creators who need their footage to actually hold attention.",
 
   // --- Contact / CTAs ---------------------------------------------------------
-  instagramHandle: "@khayam.visuals", // PLACEHOLDER — shown as text
-  instagramUrl: "https://instagram.com/khayam.visuals", // PLACEHOLDER — link target
-  whatsappNumber: "03178296614", // PLACEHOLDER — digits only, country code, no + or spaces
+  instagramHandle: "@sharpmotionx", // PLACEHOLDER — shown as text
+  instagramUrl: "https://www.instagram.com/sharpmotionx", // PLACEHOLDER — link target
+  whatsappNumber: "03123", // PLACEHOLDER — digits only, country code, no + or spaces
   whatsappPrefilledMessage:
     "Hi! I saw your portfolio and I'd like to talk about a project.",
 
@@ -42,17 +42,17 @@ export const portfolio = {
       tag: "COMMERCIAL",
     },
     {
-      youtubeId: "aqz-KE-bpKQ", // PLACEHOLDER
+      youtubeId: "kTxbhJfgLsA", // PLACEHOLDER
       title: "Short-Form Reel Cutdown",
       tag: "SOCIAL",
     },
     {
-      youtubeId: "aqz-KE-bpKQ", // PLACEHOLDER
+      youtubeId: "NPpeX_Suhpg", // PLACEHOLDER
       title: "Narrative Sizzle Reel",
       tag: "NARRATIVE",
     },
     {
-      youtubeId: "aqz-KE-bpKQ", // PLACEHOLDER
+      youtubeId: "aQgZPxxkSS4", // PLACEHOLDER
       title: "Product Teaser",
       tag: "COMMERCIAL",
     },
